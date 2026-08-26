@@ -3,7 +3,7 @@
    Design system: warm stone paper, graphite ink, sprint amber.
    ============================================================ */
 
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
 
 :root {
   --paper: #F1EEE7;
@@ -76,52 +76,12 @@ img { max-width: 100%; display: block; }
 }
 
 .brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
   text-decoration: none;
   color: var(--ink);
-}
-
-.brand-mark {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 38px;
-  height: 38px;
-  background: var(--ink);
-  color: var(--paper);
-  border-radius: 50%;
-  font-family: var(--display);
-  font-style: italic;
-  font-weight: 600;
-  font-size: 1.05rem;
-  flex-shrink: 0;
-  transition: background 0.35s ease;
-}
-
-.brand:hover .brand-mark { background: var(--amber-deep); }
-
-.brand-name {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.05;
-}
-
-.brand-name .first {
-  font-family: var(--display);
-  font-weight: 600;
-  font-size: 1.05rem;
-  letter-spacing: 0.01em;
-}
-
-.brand-name .role {
-  font-family: var(--mono);
-  font-size: 0.6rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--muted);
-  margin-top: 2px;
+  font-family: "Dancing Script", cursive;
+  font-weight: 700;
+  font-size: 2rem;
+  line-height: 1;
 }
 
 .nav {
@@ -340,13 +300,22 @@ img { max-width: 100%; display: block; }
   text-align: center;
 }
 
-.cta-band p {
+.cta-line {
   font-family: var(--display);
-  font-size: clamp(1.9rem, 3.6vw, 2.7rem);
+  font-size: clamp(1.3rem, 2.7vw, 2.3rem);
   font-weight: 700;
-  max-width: 640px;
-  margin: 0 auto 40px;
-  line-height: 1.28;
+  line-height: 1.4;
+  white-space: nowrap;
+  margin: 0;
+}
+
+.highlight { color: var(--amber-deep); }
+
+@media (max-width: 700px) {
+  .cta-line {
+    white-space: normal;
+    font-size: 1.5rem;
+  }
 }
 
 .cta-buttons {
@@ -354,6 +323,7 @@ img { max-width: 100%; display: block; }
   gap: 16px;
   justify-content: center;
   flex-wrap: wrap;
+  margin-top: 36px;
 }
 
 .btn {
@@ -605,9 +575,12 @@ img { max-width: 100%; display: block; }
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center center;
   filter: grayscale(30%);
   transition: filter 0.5s ease, transform 0.5s ease;
 }
+
+.gallery-grid img.pos-top { object-position: center 15%; }
 
 .gallery-grid figure:hover img {
   filter: grayscale(0%);
