@@ -76,15 +76,53 @@ img { max-width: 100%; display: block; }
 }
 
 .brand {
-  font-family: var(--display);
-  font-weight: 600;
-  font-size: 1.2rem;
-  letter-spacing: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
   text-decoration: none;
   color: var(--ink);
 }
 
-.brand span { color: var(--amber-deep); }
+.brand-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: 50%;
+  font-family: var(--display);
+  font-style: italic;
+  font-weight: 600;
+  font-size: 1.05rem;
+  flex-shrink: 0;
+  transition: background 0.35s ease;
+}
+
+.brand:hover .brand-mark { background: var(--amber-deep); }
+
+.brand-name {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+}
+
+.brand-name .first {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 1.05rem;
+  letter-spacing: 0.01em;
+}
+
+.brand-name .role {
+  font-family: var(--mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 2px;
+}
 
 .nav {
   display: flex;
@@ -126,10 +164,11 @@ img { max-width: 100%; display: block; }
 
 .eyebrow {
   font-family: var(--mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.28em;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--muted);
+  color: var(--amber-deep);
 }
 
 /* ---------- Hero ---------- */
@@ -162,8 +201,8 @@ img { max-width: 100%; display: block; }
 
 .hero-copy h1 {
   font-family: var(--display);
-  font-size: clamp(2.4rem, 4.4vw, 3.6rem);
-  font-weight: 600;
+  font-size: clamp(2.6rem, 4.8vw, 3.9rem);
+  font-weight: 700;
   letter-spacing: -0.005em;
   line-height: 1.03;
   margin: 10px 0 18px;
@@ -188,17 +227,18 @@ img { max-width: 100%; display: block; }
 
 .stat .value {
   font-family: var(--mono);
-  font-size: 1.3rem;
+  font-size: 1.7rem;
   color: var(--amber-deep);
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .stat .label {
   font-family: var(--mono);
-  font-size: 0.65rem;
-  letter-spacing: 0.2em;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--muted);
+  color: var(--ink-soft);
 }
 
 /* ---------- Pillars ---------- */
@@ -252,8 +292,8 @@ img { max-width: 100%; display: block; }
 .recognition-intro h2,
 .section-title {
   font-family: var(--display);
-  font-size: 1.9rem;
-  font-weight: 600;
+  font-size: 2.15rem;
+  font-weight: 700;
   letter-spacing: 0;
   margin: 10px 0 0;
   line-height: 1.15;
@@ -302,8 +342,8 @@ img { max-width: 100%; display: block; }
 
 .cta-band p {
   font-family: var(--display);
-  font-size: clamp(1.7rem, 3.4vw, 2.5rem);
-  font-weight: 600;
+  font-size: clamp(1.9rem, 3.6vw, 2.7rem);
+  font-weight: 700;
   max-width: 640px;
   margin: 0 auto 40px;
   line-height: 1.28;
@@ -395,8 +435,8 @@ img { max-width: 100%; display: block; }
 
 .page-intro h1 {
   font-family: var(--display);
-  font-size: clamp(2.1rem, 4vw, 3rem);
-  font-weight: 600;
+  font-size: clamp(2.3rem, 4.4vw, 3.3rem);
+  font-weight: 700;
   letter-spacing: -0.005em;
   margin: 0 0 20px;
   line-height: 1.08;
@@ -590,8 +630,8 @@ img { max-width: 100%; display: block; }
 
 .contact-grid h2 {
   font-family: var(--display);
-  font-size: clamp(1.8rem, 3.2vw, 2.4rem);
-  font-weight: 600;
+  font-size: clamp(2rem, 3.4vw, 2.6rem);
+  font-weight: 700;
   line-height: 1.2;
   margin: 10px 0 20px;
 }
